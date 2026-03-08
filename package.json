@@ -1,0 +1,34 @@
+{
+	"name": "svk-demo",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@poppanator/sveltekit-svg": "^5.0.0",
+		"@sveltejs/adapter-auto": "^4.0.0",
+		"@sveltejs/kit": "^2.16.0",
+		"@sveltejs/vite-plugin-svelte": "^5.0.0",
+		"@types/node": "^22.13.4",
+		"autoprefixer": "^10.4.20",
+		"svelte": "^5.0.0",
+		"svelte-check": "^4.0.0",
+		"tailwindcss": "^3.4.9",
+		"vite": "^6.0.0"
+	},
+	"dependencies": {
+		"@sveltejs/adapter-static": "^3.0.10",
+		"@tailwindcss/aspect-ratio": "^0.4.2",
+		"d3-scale": "^4.0.2",
+		"layercake": "^10.0.0",
+		"svelte-inline-svg": "^1.2.0",
+		"vite-plugin-svgr": "^4.3.0"
+	}
+}
