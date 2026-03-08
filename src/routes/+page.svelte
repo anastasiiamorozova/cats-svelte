@@ -1,5 +1,6 @@
 <script>
   import { getContext } from 'svelte';
+  import { base } from '$app/paths';
   import Card from '$components/Card.svelte';
   const getFilteredBreeds = getContext('filteredBreeds');
   const getAllBreeds = getContext('allBreeds');
@@ -10,7 +11,7 @@
 
   <!-- 🐱 TASK 1: Replace these links with a Card component, passing in props accordingly. The Card component takes props "image", "title", "subtitle", and "description" -->
   {#each filteredBreeds as breed}
-    <a href="/cat/{breed.id}">
+    <a href="{base}/cat/{breed.id}">
       <Card
         image={breed.id}
         title={breed.name}

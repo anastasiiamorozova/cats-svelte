@@ -1,4 +1,5 @@
 <script>
+  import { base } from '$app/paths';
   import Card from './Card.svelte';
 
   // Props
@@ -14,7 +15,7 @@
     <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4">
       {#each breeds as breed}
         <li>
-          <a href="/cat/{breed.id}">
+          <a href="{base}/cat/{breed.id}">
             <Card
               image={breed.id}
               title={breed.name}
